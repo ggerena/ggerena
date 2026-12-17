@@ -58,7 +58,6 @@ All playable right in the browser (mobile or desktop) and installable as PWAs �
 
 - **[ggerena.github.io](https://github.com/ggerena/ggerena.github.io)** — Personal website (`ggerena.cl`) and hosted web games
 - **[agent-extras](https://github.com/ggerena/agent-extras)** — Reusable agent skills and helper scripts
-- **[2race](https://github.com/ggerena/2race)** — HTML5 clone of Atari's *Space Race* (1973)
 
 ---
 
